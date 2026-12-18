@@ -1,0 +1,15 @@
+* This source contains many bugs, many of them were originated with the latest updates (such as how rounds work).
+Once you login the first time you won't be able to play, just relog and everything will work well.
+You can freely use this source to continue the game, create a new one, or whatever you want!
+
+Some Admin Verbs were removed as they were used a lot in the past to abuse and annoy people.
+If you want to give any Special Character to a person you gotta code it by yourself, I deleted the previous commands.
+
+By the way, the game has no admins on this source, if you want to take my verbs just edit the key "Eternal_Memories" to yours.
+To add new Admins you have to read the source and decide what verbs to give them,
+the source is a mess so I'm not going to explain where's every command, sorry >,<
+
+I hope this helps NEM Fans to develop new and cool games ^-^
+Good luck!
+
+Eternal Memories wishes you a nice day! :3
