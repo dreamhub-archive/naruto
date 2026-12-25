@@ -19,7 +19,7 @@ Nearly two and a half thousand jutsu references sit on top of that, with project
 | **Contents** | 49 source files · 1 map · 685 icon sheets · 4 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/naruto
+https://atomixentertainment.org/naruto
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
